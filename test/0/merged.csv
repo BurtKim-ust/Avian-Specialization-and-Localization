@@ -1,0 +1,5 @@
+Start (s),End (s),Scientific name,Common name,Confidence,File,Source File Index
+0.0,3.0,Turdus migratorius,American Robin,0.3018,/home/banana/birdnet/new_recs/mic0.wav,0
+3.0,6.0,Cardinalis cardinalis,Northern Cardinal,0.7743,/home/banana/birdnet/new_recs/mic0.wav,0
+6.0,9.0,Cardinalis cardinalis,Northern Cardinal,0.2562,/home/banana/birdnet/new_recs/mic0.wav,0
+9.0,12.0,Toxostoma crissale,Crissal Thrasher,0.6618,/home/banana/birdnet/new_recs/mic1.wav,1

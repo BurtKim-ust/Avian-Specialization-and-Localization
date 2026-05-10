@@ -1,0 +1,5 @@
+species,best_doa,secondary_doa,confidence,source_mic
+American Robin,90.0,30.0,0.3018,0
+Northern Cardinal,90.0,30.0,0.7743,0
+Northern Cardinal,30.0,330.0,0.2562,0
+Crissal Thrasher,30.0,90.0,0.6618,1

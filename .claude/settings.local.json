@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx expo *)",
+      "Bash(npx tsc *)",
+      "Bash(echo \"EXIT=$?\")",
+      "Bash(CI=1 EXPO_NO_DOTENV=1 timeout 25 npx expo start --no-dev --offline --port 8085)",
+      "Bash(python -m py_compile C:/senior_project/bird_watcher/separate/birdnet_server.py)",
+      "Bash(python3 *)"
+    ]
+  }
+}
